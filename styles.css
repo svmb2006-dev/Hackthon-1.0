@@ -1,0 +1,375 @@
+body{
+
+font-family:Lexend,Verdana,Arial;
+
+background:#FAF8F4;
+
+color:#2e2e2e;
+
+font-size:18px;
+
+line-height:1.6;
+
+margin:0;
+
+}
+
+
+
+.navbar{
+
+display:flex;
+
+justify-content:space-between;
+
+padding:20px 8%;
+
+align-items:center;
+
+background-color: #7BC96F; /* Green background */
+
+}
+
+
+
+.logo{
+
+font-weight:700;
+
+font-size:22px;
+
+}
+
+
+
+nav a{
+
+margin-right:20px;
+
+text-decoration:none;
+
+color:#2e2e2e;
+
+}
+
+
+
+.login-btn{
+
+background:#4F6BED;
+
+color:white;
+
+border:none;
+
+padding:10px 18px;
+
+border-radius:8px;
+
+}
+
+
+
+.hero{
+
+padding:100px 10%;
+
+max-width:700px;
+
+}
+
+
+
+.hero span{
+
+color:#4F6BED;
+
+}
+
+
+
+.primary-btn{
+
+background:#7BC96F;
+
+color:white;
+
+border:none;
+
+padding:14px 24px;
+
+border-radius:10px;
+
+margin-top:20px;
+
+}
+
+
+
+.feature-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:30px;
+
+padding:80px 10%;
+
+}
+
+
+
+.card{
+
+background:white;
+
+padding:30px;
+
+border-radius:12px;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.05);
+
+}
+
+
+
+.ai-section{
+
+padding:80px 10%;
+
+}
+
+
+
+.module{
+
+background:white;
+
+padding:25px;
+
+margin-top:20px;
+
+border-radius:12px;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.05);
+
+}
+
+
+
+textarea{
+
+width:100%;
+
+height:120px;
+
+margin-top:10px;
+
+}
+
+
+
+button{
+
+margin-top:10px;
+
+background:#7BC96F;
+
+border:none;
+
+padding:10px 16px;
+
+border-radius:8px;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+
+
+/* Dyslexia profile */
+
+.dyslexia-mode{
+
+font-family:OpenDyslexic,Lexend,Verdana;
+
+letter-spacing:0.12em;
+
+line-height:1.8;
+
+}
+
+
+
+/* ADHD focus mode */
+
+.adhd-mode p{
+
+opacity:0.35;
+
+}
+
+
+
+.adhd-mode p:hover{
+
+opacity:1;
+
+background:#fff8c6;
+
+}
+
+
+
+/* Modal styles */
+
+.modal {
+
+    display: none;
+
+    position: fixed;
+
+    z-index: 1;
+
+    left: 0;
+
+    top: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    overflow: auto;
+
+    background-color: rgb(0,0,0);
+
+    background-color: rgba(0,0,0,0.4);
+
+}
+
+
+
+.modal-content {
+
+    background-color: #fefefe;
+
+    margin: 15% auto;
+
+    padding: 20px;
+
+    border: 1px solid #888;
+
+    width: 80%;
+
+    max-width: 400px;
+
+}
+
+
+
+.close {
+
+    color: #aaa;
+
+    float: right;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+}
+
+.close:hover,
+
+.close:focus {
+
+    color: black;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+}
+
+.tab {
+
+    overflow: hidden;
+
+    border: 1px solid #ccc;
+
+    background-color: #f1f1f1;
+
+}
+
+.tab button {
+
+    background-color: inherit;
+
+    float: left;
+
+    border: none;
+
+    outline: none;
+
+    cursor: pointer;
+
+    padding: 14px 16px;
+
+    transition: 0.3s;
+
+}
+
+.tab button:hover {
+
+    background-color: #ddd;
+
+}
+
+.tab button.active {
+
+    background-color: #ccc;
+
+}
+
+.tabcontent {
+
+    display: none;
+
+    padding: 6px 12px;
+
+    border: 1px solid #ccc;
+
+    border-top: none;
+
+}
+
+.tabcontent input {
+
+    width: 100%;
+
+    padding: 8px;
+
+    margin: 8px 0;
+
+    box-sizing: border-box;
+
+}
+
+.bg-green {
+    background-color: #7BC96F;
+    color:white !important;
+    
+}
+
+.tabcontent button {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin: 8px 0;
+
+}

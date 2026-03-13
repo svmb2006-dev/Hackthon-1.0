@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adaptive Learning for Neurodivergence</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-green">
+        <a class="navbar-brand logo" href="#"><span class="book-icon">📚</span> NeuroLearn</a>
+        <div class="navbar-right">
+            <span id="user-greeting" class="user-greeting"></span>
+            <button id="auth-btn" class="nav-btn" onclick="openAuthModal()">Login</button>
+            <button id="logout-btn" class="nav-btn" style="display:none;" onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Adaptive Learning for <span>Neurodivergence</span></h1>
+            <p>Enhance your learning experience with personalized tools for dyslexia and ADHD.</p>
+            <button class="primary-btn" onclick="openAuthModal()">Explore Features</button>
+            <div id="profile-card" class="profile-card" style="display:none;"></div>
+        </div>
+        <div class="hero-image">
+            <img src="https://via.placeholder.com/450x320.png?text=NeuroLearn+Illustration" alt="Learning illustration">
+        </div>
+    </section>
+
+    <section class="feature-grid">
+        <div class="card">
+            <h3>Dyslexia Mode</h3>
+            <p>Toggle dyslexia-friendly styles.</p>
+            <button onclick="enableDyslexia()">Enable Dyslexia Mode</button>
+        </div>
+        <div class="card">
+            <h3>ADHD Focus Mode</h3>
+            <p>Toggle ADHD-friendly styles.</p>
+            <button onclick="enableFocusMode()">Enable Focus Mode</button>
+        </div>
+        <div class="card">
+            <h3>Text Simplification</h3>
+            <p>Paste text into the box and it will auto-simplify.</p>
+            <textarea id="text-input" placeholder="Paste text to simplify" onpaste="handleTextPaste(event)"></textarea>
+            <button onclick="simplifyText()">Simplify</button>
+            <p id="simplified-output"></p>
+        </div>
+    </section>
+
+    <section class="ai-section">
+        <h2>AI-Powered Features</h2>
+        <div class="module">
+            <h4>Focus Timer</h4>
+            <div class="timer-controls">
+                <input id="focus-minutes" type="number" min="1" placeholder="Minutes" />
+                <button onclick="startFocus()">Start</button>
+                <button onclick="stopFocus()">Stop</button>
+            </div>
+            <p id="focus-display">Not running</p>
+        </div>
+    </section>
+
+    <!-- Auth Modal -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeAuthModal()">&times;</span>
+            <div class="tab">
+                <button class="tablinks" onclick="openTab(event, 'Login')">Login</button>
+                <button class="tablinks" onclick="openTab(event, 'Register')">Register</button>
+            </div>
+            <div id="Login" class="tabcontent">
+                <h3>Login</h3>
+                <input type="email" id="login-email" placeholder="Email">
+                <input type="password" id="login-password" placeholder="Password">
+                <button onclick="login()">Login</button>
+                <button onclick="loginGoogle()">Login with Google</button>
+            </div>
+            <div id="Register" class="tabcontent">
+                <h3>Register</h3>
+                <input type="email" id="register-email" placeholder="Email">
+                <input type="password" id="register-password" placeholder="Password">
+                <button onclick="register()">Register</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
